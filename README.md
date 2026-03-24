@@ -1,0 +1,1 @@
+Name Art Generator with CRUD and CI/CD
